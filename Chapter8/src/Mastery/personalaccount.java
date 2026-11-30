@@ -8,7 +8,7 @@ public class personalaccount extends account {
         super(bal, fName, lName, street, city, province, postalCode);
     }
 
-    public PersonalAcct(String ID) {
+    public personalaccount(String ID) {
         super(ID);
     }
 

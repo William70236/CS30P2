@@ -1,6 +1,5 @@
 package Mastery;
 
-import java.text.NumberFormat;
 
 public class minivan extends vehicle {
     private boolean powerSlidingDoors;
